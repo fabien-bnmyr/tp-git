@@ -2,6 +2,6 @@
 public class Main {
     //Le programme commence ici
     public static void main(String[] args) {
-        System.out.println("Hello world!");
+        System.out.println("Bonjour Fabien");
     }
 }
